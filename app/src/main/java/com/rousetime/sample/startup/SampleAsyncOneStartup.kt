@@ -22,7 +22,7 @@ class SampleAsyncOneStartup : AndroidStartup<String>() {
     override fun waitOnMainThread(): Boolean = false
 
     override fun dependencies(): List<Class<out Startup<*>>>? {
-        return listOf(SampleSyncOneStartup::class.java)
+        return listOf(SampleSyncThreeStartup::class.java)
     }
 
     override fun onDependenciesCompleted(startup: Startup<*>, result: Any?) {
