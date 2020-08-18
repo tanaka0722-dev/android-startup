@@ -15,7 +15,7 @@ class SampleAsyncFourStartup : AndroidStartup<String>() {
     override fun callCreateOnMainThread(): Boolean = false
 
     override fun create(context: Context): String? {
-        Thread.sleep(1500)
+        Thread.sleep(1000)
         return "$mResult + async four"
     }
 
