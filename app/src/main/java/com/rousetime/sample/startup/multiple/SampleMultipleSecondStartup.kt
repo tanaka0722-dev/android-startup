@@ -10,10 +10,10 @@ import com.rousetime.android_startup.annotation.MultipleProcess
  * Email: idisfkj@gmail.com.
  */
 @MultipleProcess(":multiple.provider")
-class SampleMultipleSecondStartup : AndroidStartup<Boolean>() {
+class SampleMultipleSecondStartup : AndroidStartup<String>() {
 
-    override fun create(context: Context): Boolean? {
-        return true
+    override fun create(context: Context): String? {
+        return SampleMultipleSecondStartup::class.java.simpleName
     }
 
     override fun callCreateOnMainThread(): Boolean = false
